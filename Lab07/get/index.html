@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- TASK A1 (1 pt): Add Tailwind Play CDN in <head> -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Random User (GET)</title>
+  </head>
+
+  <body class="min-h-screen flex items-center justify-center bg-gray-100">
+    <!-- TASK A1 (2 pts): Create a centered card layout -->
+    <div class="bg-white shadow-lg rounded-lg p-6 w-full max-w-md text-center space-y-4">
+      <h1 class="text-2xl font-bold text-black-800">
+        Random User (GET)
+      </h1>
+
+      <button
+        id="btnLoad"
+        class="px-4 py-2 bg-green-600 text-white rounded hover:bg-green-700 transition"
+      >
+        Load user
+      </button>
+      <button
+        id="btnClear"
+        class="px-4 py-2 bg-gray-500 text-white rounded hover:bg-gray-700 transition"
+      >
+        Clear
+      </button>
+
+      <p id="status" class="text-sm text-green-500"></p>
+
+      <div id="result" class="hidden text-left text-sm text-balck-700">
+        <!-- User data will appear here -->
+      </div>
+    </div>
+
+    <!-- TASK A1 (1 pt): Link get/app.js (use defer) -->
+    <script src="./app.js" defer></script>
+  </body>
+</html>
